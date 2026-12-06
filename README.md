@@ -13,6 +13,8 @@ It turns source material, design reviews, incidents, and decisions into a persis
 
 Everything is generic. Add your own project profile; never commit private incidents, credentials, customer data, or production logs.
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the full component and ingest flow.
+
 ## Layout
 
 ```text
